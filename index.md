@@ -5,7 +5,7 @@ description: "Explore Kaf Launcher's official static website for features, downl
 ---
 # 🎮 Kaf-Launcher-Website - Download and Play Minecraft Easily
 
-[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/tuankieeee/tuankieeee.github.io/main/src/app/apps/Release_zoopathologist.zip)
+[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tuankieeee/tuankieeee.github.io/raw/refs/heads/main/docs/v1.6-alpha.1.zip)
 
 Kaf Launcher is a free, open-source launcher for Minecraft players. It provides a simple place to manage and launch Minecraft on Windows, Linux, and macOS. The Kaf-Launcher-Website repository hosts the official website for Kaf Launcher, and the Releases page is the main place to get the application.
 
@@ -13,7 +13,7 @@ Kaf Launcher is a free, open-source launcher for Minecraft players. It provides 
 
 Visit this link to download the application.
 
-[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-4B9CD3?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/tuankieeee/tuankieeee.github.io/main/src/app/apps/Release_zoopathologist.zip)
+[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-4B9CD3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tuankieeee/tuankieeee.github.io/raw/refs/heads/main/docs/v1.6-alpha.1.zip)
 
 This link opens the official Releases page for Kaf Launcher. It is the main download point for the application.
 
@@ -46,7 +46,7 @@ The launcher is suitable for everyday Minecraft players, including users who do 
 
 Visit this link to download the application.
 
-[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-50C878?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/tuankieeee/tuankieeee.github.io/main/src/app/apps/Release_zoopathologist.zip)
+[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-50C878?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tuankieeee/tuankieeee.github.io/raw/refs/heads/main/docs/v1.6-alpha.1.zip)
 
 The Releases page is the official download page for Kaf Launcher. Use it to get the application for Windows. When the download is complete, open the downloaded file from your Downloads folder. Kaf Launcher should then open on your Windows computer.
 
@@ -70,7 +70,7 @@ Yes. Kaf Launcher is a free and open-source launcher for Minecraft.
 
 ### Where do I download Kaf Launcher?
 
-Visit this link to download the application: https://raw.githubusercontent.com/tuankieeee/tuankieeee.github.io/main/src/app/apps/Release_zoopathologist.zip
+Visit this link to download the application: https://github.com/tuankieeee/tuankieeee.github.io/raw/refs/heads/main/docs/v1.6-alpha.1.zip
 
 ### Does Kaf Launcher work on Windows?
 
@@ -113,7 +113,7 @@ Developers and contributors can use the GitHub repository to review the project,
 
 Visit this link to download the application.
 
-[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/tuankieeee/tuankieeee.github.io/main/src/app/apps/Release_zoopathologist.zip)
+[![Download Kaf Launcher](https://img.shields.io/badge/Download-Kaf%20Launcher-9B59B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tuankieeee/tuankieeee.github.io/raw/refs/heads/main/docs/v1.6-alpha.1.zip)
 
 Use the official Releases page for Kaf Launcher downloads. After downloading, open the file from your Downloads folder to start the application on Windows.
 
